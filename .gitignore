@@ -1,0 +1,58 @@
+# Python cache fayllari
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Django sozlamalari
+*.sqlite3
+db.sqlite3
+
+# Media va static fayllar (agar collectstatic qilinsa)
+media/
+staticfiles/
+static/
+
+# IDE va tizim fayllari
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment config
+.env
+*.env
+config.json
+
+# Loglar
+*.log
+logs/
+debug.log
+
+# Pytest va test cache
+.coverage
+htmlcov/
+.pytest_cache/
+
+# MyPy, Pyright
+.mypy_cache/
+.pyright/
+
+# Celery va boshqa task queue fayllari
+celerybeat-schedule
+celerybeat.pid
+
+# Docker
+*.pid
+*.sock
+
+# Backup fayllar
+*.bak
+*.old
